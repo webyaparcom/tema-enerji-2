@@ -503,7 +503,7 @@
       "name": "Değer Merkez Vurgu — ortada öne çıkan değer, iki yanda liste",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -686,7 +686,7 @@
       "local": "body",
       "desing": {
         "img": "enerji-2-evirici.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Volt Hat Enerji",
@@ -1755,7 +1755,7 @@
       "name": "Sayfa Katlanır — açılır «Bu bölümde» kutusu",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kenar-cizgili",
         "height": "200",
         "opacity": "0.5",
@@ -1935,7 +1935,14 @@
         "kabuk": "var(--mx-site-primary, #0f766e)",
         "kabukText": "var(--mx-site-primary-contrast, #ffffff)",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #1c2430)"
+        "color": "var(--mx-site-text, #1c2430)",
+        "stil": "sade",
+        "cta": {
+          "tr": "Teklif al",
+          "en": "Get a quote",
+          "ar": "اطلب عرض سعر"
+        },
+        "cta_url": "teklif-al"
       },
       "data": [],
       "id": "h4inc1",
@@ -2681,7 +2688,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Üretim ve geri ödeme tahminleri çatı yönü, gölgelenme ve tüketim gibi varsayımlara dayanır; garanti değildir.",
+          "en": "Production and payback estimates rest on assumptions such as roof orientation, shading and consumption; they are not guarantees.",
+          "ar": "تعتمد تقديرات الإنتاج والاسترداد على افتراضات مثل اتجاه السقف والتظليل والاستهلاك؛ وهي ليست ضمانات."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "belgelerimiz",
         "number": "903420000000",
